@@ -1,0 +1,36 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background-color: purple;
+  color: #fff;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: bold;
+  text-decoration: none;
+  color: #fff;
+}
+
+.logo:hover {
+  color: #00bcd4;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+}
+
+.cart {
+  background-color: #00bcd4;
+  padding: 8px 15px;
+  border-radius: 20px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.cart:hover {
+  background-color: #0097a7;
+}
